@@ -2,6 +2,11 @@
 
 A complete customer segmentation analysis using the Mall Customers dataset with both K-Means and DBSCAN clustering algorithms.
 
+## Live demo
+Try the demo here:
+
+[Open the live demo → Customer Segmentation Project by Aatiqa](http://customer-segmentation-by-nastenka.streamlit.app/)
+
 ## Project Structure
 
 ```
